@@ -1,0 +1,21 @@
+#include <cs50.h>
+#include <stdio.h>
+float average(int length, int number[])
+{
+   float sum=0;
+    for(int i=0;i<length;i++)
+    {
+        sum+=number[i];
+    }
+ return  sum/(float)length;
+}
+int main(void)
+{
+   int n=get_int("How many numbers?" );
+    int scores[n];
+    for(int i=0;i<n;i++)
+    {
+        scores[i]=get_int("Score:  ");
+    }
+        printf("AVERAGE: %f\n", average(n,scores));
+}
